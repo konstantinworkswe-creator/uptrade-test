@@ -1,0 +1,40 @@
+.textInput {
+  width: 100%;
+}
+
+.textInput input {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-lg);
+  font-size: var(--font-size-lg);
+  min-height: 48px;
+  height: 48px;
+  transition: all 0.2s ease;
+  width: 100%;
+  max-width: none;
+}
+
+.textInput input:focus {
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-focus);
+}
+
+.textInput label {
+  font-weight: 500;
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-sm);
+}
+
+.textInput .mantine-Input-input,
+.textInput .mantine-TextInput-input {
+  width: 100%;
+  max-width: none;
+}
+
+.textInput .mantine-Input-wrapper,
+.textInput .mantine-TextInput-wrapper,
+.textInput .mantine-Input-root,
+.textInput .mantine-TextInput-root {
+  width: 100%;
+  max-width: none;
+}

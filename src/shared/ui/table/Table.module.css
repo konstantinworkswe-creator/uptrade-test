@@ -1,0 +1,108 @@
+.table {
+  background: var(--color-background);
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  min-width: var(--table-min-width);
+}
+
+.tableFixed {
+  table-layout: fixed;
+}
+
+.tableAuto {
+  table-layout: auto;
+}
+
+.table thead tr {
+  background: var(--color-background-secondary);
+}
+
+.table thead th {
+  font-weight: 600;
+  color: var(--color-text-primary);
+  padding: var(--spacing-md);
+  border-bottom: var(--border-width-md) solid var(--color-primary);
+  text-align: left;
+  font-size: var(--font-size-md);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.table tbody td {
+  padding: var(--spacing-md);
+  border-bottom: var(--border-width-sm) solid var(--color-border);
+  color: var(--color-text-primary);
+  font-size: var(--font-size-md);
+  vertical-align: middle;
+}
+
+.table tbody tr {
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.table tbody tr:hover {
+  background: var(--color-background-secondary);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.table tbody tr:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.colAuto { width: auto; }
+.colMin { width: 1%; }
+.colMax { width: 100%; }
+
+.textLeft { text-align: left; }
+.textCenter { text-align: center; }
+.textRight { text-align: right; }
+
+.textEllipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.textWrap {
+  white-space: normal;
+  word-break: break-word;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  width: 100%;
+  border-radius: var(--radius-md);
+}
+
+@media (max-width: 768px) {
+  .table {
+    font-size: var(--font-size-sm);
+  }
+  
+  .table thead th,
+  .table tbody td {
+    padding: var(--spacing-sm);
+  }
+}
+
+@media (max-width: 480px) {
+  .table {
+    font-size: var(--font-size-xs);
+  }
+  
+  .table thead th,
+  .table tbody td {
+    padding: var(--spacing-xs);
+  }
+}

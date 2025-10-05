@@ -1,0 +1,49 @@
+:root {
+  --color-primary: #667eea;
+  --color-primary-dark: #5a6fd8;
+  --color-secondary: #764ba2;
+  --color-secondary-dark: #6a4190;
+  
+  --color-background: #ffffff;
+  --color-background-secondary: #f8f9fa;
+  --color-border: #e9ecef;
+  
+  --color-text-primary: #495057;
+  --color-text-secondary: #6c757d;
+  --color-text-white: #ffffff;
+  
+  --color-error: #dc2626;
+  --color-error-background: #fee2e2;
+  --color-error-border: #fecaca;
+  
+  --header-height: 60px;
+  --sidebar-width: 280px;
+  
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  
+  --border-width-sm: 1px;
+  --border-width-md: 2px;
+  --border-width-lg: 3px;
+  
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --shadow-md: 4px 0 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.12);
+  --shadow-focus: 0 0 0 2px rgba(102, 126, 234, 0.2);
+  --shadow-hover: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --shadow-active: 0 1px 4px rgba(0, 0, 0, 0.1);
+  
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  
+  --table-min-width: 600px;
+  --table-min-width-tablet: 500px;
+  --table-min-width-mobile: 400px;
+}

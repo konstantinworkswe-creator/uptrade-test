@@ -1,0 +1,48 @@
+.backButton {
+  margin-bottom: var(--spacing-lg);
+}
+
+.userHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-lg);
+}
+
+.editButton {
+  margin-left: auto;
+}
+
+.userAvatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 3px solid var(--color-primary);
+}
+
+.userName {
+  margin: 0;
+  color: var(--color-text-primary);
+}
+
+.userId {
+  margin: var(--spacing-xs) 0 0 0;
+  color: var(--color-text-secondary);
+}
+
+.contactCard {
+  background: var(--color-background-secondary);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+}
+
+.contactTitle {
+  margin: 0 0 var(--spacing-md) 0;
+  color: var(--color-text-primary);
+}
+
+.contactInfo {
+  margin: 0;
+  color: var(--color-text-primary);
+}
